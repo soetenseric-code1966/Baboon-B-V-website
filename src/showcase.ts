@@ -109,6 +109,20 @@ export const SHOWCASE: ShowcaseItem[] = [
     video: '/video/schadeportaal.mp4',
     duur: 33000,
   },
+  {
+    // Showcase Qinsuranz × Trustport (besluit Eric 28-11-2026): getekende animatie met verzonnen gegevens.
+    // Geen link: de testsite staat op noindex. Trustport gaf toestemming voor naam en logo (28-11-2026).
+    name: { nl: 'Qinsuranz × Trustport', en: 'Qinsuranz × Trustport' },
+    kind: { nl: 'Platform', en: 'Platform' },
+    stage: { nl: 'test · white label', en: 'test · white label' },
+    text: {
+      nl: 'Online zakelijke transportverzekering voor Trustport. De aanvraag begint met het kenteken: merk, type, APK en WAM komen direct uit de RDW. Daarna een offerte met dekkingsalternatieven, akkoord in het klantportaal, de polis, en bij schade melden via de app met de complete schadeafwikkeling, inclusief herstel met partners. Partners en dealers gebruiken dezelfde motor onder hun eigen naam (white label).',
+      en: 'Online commercial transport insurance for Trustport. The application starts with the licence plate: make, type, MOT and liability insurance come straight from the Dutch vehicle register (RDW). Then a quote with cover alternatives, acceptance in the customer portal, the policy, and for damage a report via the app with complete claims handling, including repair with partners. Partners and dealers use the same engine under their own name (white label).',
+    },
+    screen: '/video/qinsuranz.jpg',
+    video: '/video/qinsuranz.mp4',
+    duur: 39200,
+  },
 ];
 
 export const SHOWCASE_TEXT = {
