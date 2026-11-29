@@ -101,6 +101,21 @@ export const LIVE = [
       en: ['Cost per km and per mm, by brand, size, position and vehicle', 'Anomalies and uneven wear at a glance', 'Replacement planning, budget and forecast'],
     },
   },
+  {
+    // Besluit Eric 28-11-2026: geen link, de testsite staat op noindex. Trustport gaf toestemming voor naam en logo.
+    name: 'Trustport',
+    screen: '/video/qinsuranz.jpg',
+    status: 'test · white label',
+    kind: { nl: 'Platform · zakelijke verzekering', en: 'Platform · commercial insurance' },
+    text: {
+      nl: 'Online zakelijke transportverzekering voor Trustport: van aanvraag tot polis en schade in één platform. Het kenteken haalt merk, type, APK en WAM direct uit de RDW; de klant krijgt een offerte met dekkingsalternatieven en gaat akkoord in het klantportaal. Partners en dealers gebruiken dezelfde motor onder hun eigen naam.',
+      en: 'Online commercial transport insurance for Trustport: from application to policy and claims in one platform. The licence plate pulls make, type, MOT and liability cover straight from the RDW; the customer gets a quote with cover alternatives and accepts it in the customer portal. Partners and dealers use the same engine under their own name.',
+    },
+    points: {
+      nl: ['Aanvraag op kenteken met RDW-gegevens', 'Offerte met dekkingsalternatieven, akkoord in het klantportaal', 'Schade melden via de app, complete afwikkeling incl. herstel met partners'],
+      en: ['Application by licence plate with RDW data', 'Quote with cover alternatives, acceptance in the customer portal', 'Report damage via the app, full claims handling incl. repair with partners'],
+    },
+  },
 ] as const;
 
 export const LIVE_TEXT = {

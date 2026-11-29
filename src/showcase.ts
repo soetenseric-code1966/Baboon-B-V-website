@@ -110,9 +110,10 @@ export const SHOWCASE: ShowcaseItem[] = [
     duur: 33000,
   },
   {
-    // Showcase Qinsuranz × Trustport (besluit Eric 28-11-2026): getekende animatie met verzonnen gegevens.
+    // Showcase Trustport (besluit Eric 28-11-2026, naam aangepast van Qinsuranz × Trustport): getekende animatie met verzonnen gegevens.
     // Geen link: de testsite staat op noindex. Trustport gaf toestemming voor naam en logo (28-11-2026).
-    name: { nl: 'Qinsuranz × Trustport', en: 'Qinsuranz × Trustport' },
+    name: { nl: 'Trustport', en: 'Trustport' },
+    host: 'trustport',
     kind: { nl: 'Platform', en: 'Platform' },
     stage: { nl: 'test · white label', en: 'test · white label' },
     text: {
