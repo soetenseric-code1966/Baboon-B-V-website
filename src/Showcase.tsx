@@ -94,6 +94,7 @@ export default function Showcase({ lang, signal, title, sub }: { lang: Lang; sig
             <span style={{ fontFamily: MONO, fontSize: 11, fontWeight: 600, padding: '4px 10px', borderRadius: 999, background: '#14213D', color: '#FFFFFF', textTransform: 'uppercase' }}>{it.kind[lang]}</span>
             <span style={{ fontFamily: MONO, fontSize: 12, color: '#5C6378' }}>{it.stage[lang]}</span>
           </div>
+          {it.logo ? <span style={{ alignSelf: 'flex-start', marginTop: 16, background: it.logoVlak ?? '#14213D', borderRadius: 12, padding: '10px 14px', lineHeight: 0 }}><img src={it.logo} alt={`Logo ${name}`} width={111} height={53} style={{ display: 'block', width: 111, height: 'auto' }} /></span> : null}
           <div style={{ fontSize: 40, fontWeight: 700, letterSpacing: '-1.2px', marginTop: 14, lineHeight: 1.05 }}>{name}</div>
           <p style={{ fontSize: 17, lineHeight: 1.6, color: '#3A4258', margin: '12px 0 0' }}>{it.text[lang]}</p>
           {it.url ? (

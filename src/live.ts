@@ -102,8 +102,13 @@ export const LIVE = [
     },
   },
   {
-    // Besluit Eric 28-11-2026: geen link, de testsite staat op noindex. Trustport gaf toestemming voor naam en logo.
+    // Testsite met verzonnen gegevens (noindex), link besloten door Eric 29-11-2026. Trustport gaf toestemming voor naam en logo.
     name: 'Trustport',
+    title: { nl: 'Trustport verzekeringen', en: 'Trustport insurance' },
+    url: 'https://test-trustport.pages.dev/',
+    host: 'test-trustport.pages.dev',
+    logo: '/showcase/trustport-logo.png',
+    logoVlak: '#21406b',
     screen: '/video/qinsuranz.jpg',
     status: 'test · white label',
     kind: { nl: 'Platform · zakelijke verzekering', en: 'Platform · commercial insurance' },

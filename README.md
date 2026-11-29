@@ -66,7 +66,7 @@ Plaatshouders uit het ontwerp en aanpassingen (contact via mail, inloggen nog ni
 
 ## Opgeleverde projecten tonen
 
-- Blok "Live in gebruik" op Wat we bouwen: `src/live.ts`. Een project zonder `url` (nu Trustport, 28-11-2026) krijgt geen knop en geen klikbaar scherm. Carrousel op de homepage: `src/showcase.ts`.
+- Blok "Live in gebruik" op Wat we bouwen: `src/live.ts`. Een project zonder `url` krijgt geen knop en geen klikbaar scherm; met `logo` (en `logoVlak`) toont de kaart het logo van de klant (nu Trustport verzekeringen, 29-11-2026, met link naar de testsite test-trustport.pages.dev; status "test …" geeft de knop "Bekijk de demo"). Carrousel op de homepage: `src/showcase.ts`.
 - Schermafbeeldingen in `public/showcase/` (1600 × 1000, jpg). Nu: Qeldr, Urenregistratie, Aardappelmonitor (beginscherm, toegevoegd 27-10-2026), Dagplanning wagenpark (planbord ingelogd als vlootbeheerder in de demo, toegevoegd 28-10-2026); het Verzekerings- en schadeportaal is sinds 30-10-2026 een animatie (zie Getekende animaties).
 - Alleen eigen producten, of klantprojecten met akkoord van de klant.
 
