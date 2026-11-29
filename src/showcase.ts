@@ -12,6 +12,9 @@ export type ShowcaseItem = {
   screen?: string;
   // Getekende animatie (30-10-2026): video in plaats van de schermafbeelding; `screen` is dan de poster.
   video?: string;
+  // Logo van de klant (alleen met akkoord), wit op `logoVlak`.
+  logo?: string;
+  logoVlak?: string;
   // Hoe lang dit project in beeld blijft (ms); standaard SHOWCASE_INTERVAL. Bij een video: de lengte van de video.
   duur?: number;
 };
@@ -111,9 +114,12 @@ export const SHOWCASE: ShowcaseItem[] = [
   },
   {
     // Showcase Trustport (besluit Eric 28-11-2026, naam aangepast van Qinsuranz × Trustport): getekende animatie met verzonnen gegevens.
-    // Geen link: de testsite staat op noindex. Trustport gaf toestemming voor naam en logo (28-11-2026).
-    name: { nl: 'Trustport', en: 'Trustport' },
-    host: 'trustport',
+    // Link naar de testsite (verzonnen gegevens, noindex; besluit Eric 29-11-2026). Trustport gaf toestemming voor naam en logo (28-11-2026).
+    name: { nl: 'Trustport verzekeringen', en: 'Trustport insurance' },
+    url: 'https://test-trustport.pages.dev/',
+    host: 'test-trustport.pages.dev',
+    logo: '/showcase/trustport-logo.png',
+    logoVlak: '#21406b',
     kind: { nl: 'Platform', en: 'Platform' },
     stage: { nl: 'test · white label', en: 'test · white label' },
     text: {
