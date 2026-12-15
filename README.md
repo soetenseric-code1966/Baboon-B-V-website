@@ -95,5 +95,5 @@ Plaatshouders uit het ontwerp en aanpassingen (contact via mail, inloggen nog ni
 - `index.html`: deelbeeld `og:image` = `public/deelbeeld.jpg` (slotbeeld van de Qfleetz-animatie); logo voor Google: `public/logo.png` (512 × 512).
 - Voet: link naar de LinkedIn-pagina Datawerf Software.
 - De apps (Aardappelmonitor, Dagplanning, Wielen, Qtyrez) linken onderaan terug naar datawerf.com ("Gemaakt met Datawerf").
-- **Vehisell** (15-12-2026): klantproject van Datawerf in de carrousel en bij Wat we bouwen (`src/showcase.ts`, `src/live.ts`), live, link naar www.vehisell.com, beeld van de homepage (`public/showcase/vehisell.jpg`).
+- **Vehisell** (15-12-2026): klantproject van Datawerf in de carrousel en bij Wat we bouwen (`src/showcase.ts`, `src/live.ts`), live, link naar www.vehisell.com, beeld van de homepage (`public/showcase/vehisell.jpg`) bij Wat we bouwen; in de carrousel de animatie `public/video/vehisell.mp4`/`.webm` (poster `vehisell.jpg`), van inspectie tot verkocht en afgeleverd.
 - Voet en Contact zonder plaatsnaam (02-11-2026); op Contact geen kaart meer met logo, handelsnaam, e-mail en KvK (staat al in de voet); de vestigingsplaats staat alleen in de privacyverklaring bij de bedrijfsgegevens.
