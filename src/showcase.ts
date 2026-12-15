@@ -141,7 +141,9 @@ export const SHOWCASE: ShowcaseItem[] = [
     },
     url: 'https://www.vehisell.com',
     host: 'vehisell.com',
-    screen: '/showcase/vehisell.jpg',
+    screen: '/video/vehisell.jpg',
+    video: '/video/vehisell.mp4', // getekende animatie (15-12-2026): van inspectie tot verkocht en afgeleverd, voorbeeldcijfers
+    duur: 52200,
   },
 ];
 
