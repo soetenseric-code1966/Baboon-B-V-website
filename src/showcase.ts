@@ -130,6 +130,19 @@ export const SHOWCASE: ShowcaseItem[] = [
     video: '/video/qinsuranz.mp4',
     duur: 39200,
   },
+  {
+    // Vehisell (besluit Eric 15-12-2026): platform van Vehisell B.V., gebouwd door Datawerf; klant gaf akkoord.
+    name: { nl: 'Vehisell', en: 'Vehisell' },
+    kind: { nl: 'Platform', en: 'Platform' },
+    stage: { nl: 'live', en: 'live' },
+    text: {
+      nl: 'Alles-in-één software voor bedrijven die werken met voertuigen, machines en materieel: van inspectie en taxatie via inkoop en voorraad tot verkoop, remarketing en administratie, in één systeem. Advertenties gaan in één keer naar de advertentieportalen, en per object is de marktwaarde, de boekwaarde en de prijsontwikkeling te zien. Voor transport, landbouw, grondverzet, handel, intern transport en verhuur.',
+      en: 'All-in-one software for companies that work with vehicles, machines and equipment: from inspection and valuation through purchasing and stock to sales, remarketing and administration, in one system. Listings go to the ad portals in one go, and each object shows its market value, book value and price development. For transport, agriculture, earthmoving, trade, materials handling and rental.',
+    },
+    url: 'https://www.vehisell.com',
+    host: 'vehisell.com',
+    screen: '/showcase/vehisell.jpg',
+  },
 ];
 
 export const SHOWCASE_TEXT = {
