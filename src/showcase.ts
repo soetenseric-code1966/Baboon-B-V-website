@@ -68,6 +68,9 @@ export const SHOWCASE: ShowcaseItem[] = [
     },
     url: 'https://www.qfleetz.com',
     host: 'qfleetz.com',
+    screen: '/video/qfleetz.jpg',
+    video: '/video/qfleetz.mp4', // getekende animatie (15-12-2026): van factuur tot TCO, voorbeeldcijfers
+    duur: 48400,
   },
   {
     name: { nl: 'Aardappelmonitor', en: 'Potato monitor' },
