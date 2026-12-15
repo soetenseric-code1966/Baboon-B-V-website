@@ -121,6 +121,23 @@ export const LIVE = [
       en: ['Application by licence plate with RDW data', 'Quote with cover alternatives, acceptance in the customer portal', 'Report damage via the app, full claims handling incl. repair with partners'],
     },
   },
+  {
+    // Vehisell (besluit Eric 15-12-2026): platform van Vehisell B.V. (klant), gebouwd door Datawerf.
+    name: 'Vehisell',
+    url: 'https://www.vehisell.com',
+    host: 'vehisell.com',
+    screen: '/showcase/vehisell.jpg',
+    status: 'live',
+    kind: { nl: 'Platform · voertuighandel', en: 'Platform · vehicle trading' },
+    text: {
+      nl: 'Alles-in-één software voor bedrijven die werken met voertuigen, machines en materieel: van inspectie en taxatie via inkoop en voorraad tot verkoop, remarketing en administratie, in één systeem. Advertenties gaan in één keer naar de advertentieportalen, en per object is de marktwaarde, de boekwaarde en de prijsontwikkeling te zien. Voor transport, landbouw, grondverzet, handel, intern transport en verhuur.',
+      en: 'All-in-one software for companies that work with vehicles, machines and equipment: from inspection and valuation through purchasing and stock to sales, remarketing and administration, in one system. Listings go to the ad portals in one go, and each object shows its market value, book value and price development. For transport, agriculture, earthmoving, trade, materials handling and rental.',
+    },
+    points: {
+      nl: ['Inspectie, taxatie en inkoop op één plek', 'Voorraad, verkoop en publiceren naar advertentieportalen', 'Marktwaarde, boekwaarde en prijsontwikkeling per object'],
+      en: ['Inspection, valuation and purchasing in one place', 'Stock, sales and publishing to ad portals', 'Market value, book value and price development per object'],
+    },
+  },
 ] as const;
 
 export const LIVE_TEXT = {
